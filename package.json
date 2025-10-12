@@ -1,14 +1,25 @@
 {
   "name": "n8n",
   "version": "1.0.0",
-  "description": "",
+  "description": "N8N Server - Plataforma de automação de workflows pronta para produção com interface visual para integrar aplicações e automatizar processos",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "n8n"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "n8n",
+    "workflow",
+    "automation",
+    "integration",
+    "low-code",
+    "self-hosted",
+    "zapier-alternative",
+    "make-alternative",
+    "workflow-automation",
+    "api-integration"
+  ],
+  "author": "ShardCloud",
   "license": "ISC",
   "dependencies": {
     "n8n": "^1.114.4"
