@@ -20,7 +20,7 @@
     "api-integration"
   ],
   "author": "ShardCloud",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "n8n": "^1.114.4"
   }
