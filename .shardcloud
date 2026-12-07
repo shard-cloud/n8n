@@ -1,0 +1,6 @@
+DISPLAY_NAME=n8n
+DESCRIPTION=Self-hosted workflow automation platform with a visual editor, 400+ integrations, webhooks and cron triggers — an open-source alternative to Zapier/Make.
+MEMORY=1024
+VERSION=24.23.0
+LANGUAGE=node
+CUSTOM_COMMAND=export N8N_PORT=80 && npm start
